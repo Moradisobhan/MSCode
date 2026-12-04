@@ -1,0 +1,20 @@
+مرورگر داخلی MS Code — Chromium بستهٔ رسمی Win_x64 snapshot 1745146
+================================================================
+منبع (رسمی گوگل):
+  https://commondatastorage.googleapis.com/chromium-browser-snapshots/Win_x64/1745146/chrome-win.zip
+  sha256 مبدأ: (بستهٔ کامل) — ما فقط اجزای لازم را جدا کرده‌ایم:
+  • chrome.exe + chrome.dll + وابستگی‌های اجرا + locales فقط en-US و fa
+  • حذف: interactive_ui_tests.exe (۳۶۹MB باینری تست)، setup.exe،
+    سرویس‌های ارتقا، ۲۲۶ locale دیگر (~۵۰MB)
+
+هش بستهٔ نهایی (browser-internal.zip):
+  8883217ea4a5c4a91e17e752b364113de8fd3f7134d3aae9bca11ebc7ddd9017
+
+مجوز: Chromium BSD-style + اجزای Third-party — متن کامل:
+  https://chromium.googlesource.com/chromium/src/+/main/LICENSE
+  (در بستهٔ اصلی chrome-win.zip فایل LICENSE نیست؛ مرجع آنلاین بالاست.
+   پیش از توزیع تجاری، LICENSE رسمی را از همان نشانی ضمیمه کنید.)
+
+نصب: بخش اختیاری «مرورگر داخلی» نصاب MSCode این بسته را در
+  <ProgramFiles>\MSCode\browser استخراج می‌کند؛ livebrowser.py مسیر
+  browser\chrome.exe را در اولویت جستجو دارد (نسخهٔ ۴.۱۴.۰).

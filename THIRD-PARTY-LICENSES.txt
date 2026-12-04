@@ -1,0 +1,83 @@
+MS Code — مجوزها و اعتبارنامه‌های نرم‌افزارهای ثالث (Third-Party Notices)
+======================================================================
+نسخهٔ سند: ۴.۱۴.۰ — این فایل بخشی الزامی از توزیع MS Code است و نباید از
+بستهٔ انتشار حذف شود. هر مجوز در پوشهٔ licenses/ نیز به‌صورت کامل موجود است.
+
+این فهرست توسط چرخهٔ ۴.۱۳.۰ (رفع یافتهٔ L-01 گزارش دودوسیل) تهیه شد.
+
+──────────────────────────────────────────────────────────────────────────────
+۱) پایتون (Python) — ران‌تایم جاسازی‌شدهٔ برنامه
+   مسیر در بسته: python/
+   مجوز: PSF License Version 2 (Python Software Foundation)
+   نویسنده: Python Software Foundation — Guido van Rossum و همکاران
+   متن کامل: python/LICENSE.txt (ضمن بسته)
+   نکته: استفاده و توزیع مجاز است؛ الزامات PSF (حفظ اعلان حق نشر در
+   نسخه‌های بازتوزیع‌شده) رعایت شده است.
+
+۲) Monaco Editor — ادیتور کد مبتنی بر وب (پروژهٔ VS Code)
+   مسیر در بسته: app/static/vendor/monaco-vs/
+   مجوز: MIT License — Copyright (c) 2016 - present Microsoft Corporation
+   متن کامل: app/static/vendor/monaco-vs/LICENSE.txt (ضمن بسته)
+   نکته: مجوز MIT الزام می‌کند اعلان حق نشر و این مجوز در همهٔ نسخه‌های
+   توزیع‌شده بماند — همین فایل همان اعلان است.
+
+۳) فونت Vazirmatn — فونت فارسی رابط کاربری
+   مسیر در بسته: app/static/fonts/Vazirmatn-*.woff2
+   مجوز: SIL Open Font License 1.1 (OFL-1.1)
+   نویسنده: صابر ربی‌کرافت (Saber Rastikerdar) و همکاران
+   منبع: https://github.com/rastikerdar/vazirmatn
+   نکته: OFL اجازهٔ استفاده، توزیع و جاسازی در برنامه را می‌دهد؛ فروش
+   فونت به‌تنهایی مجاز نیست (نسخهٔ فونت باید همراه نرم‌افزار باشد).
+
+۴) llama.cpp — موتور استنتاج مدل‌های زبانی آفلاین
+   مسیر پس از دانلود: data/localmodel/engine/ (بستهٔ رسمی ggml-org)
+   مجوز: MIT License — Copyright (c) 2023-2026 Georgi Gerganov و همکاران
+   منبع: https://github.com/ggml-org/llama.cpp (release b12283)
+   نکته: در ۴.۱۳.۰ هش SHA-256 بستهٔ دانلودی در برنامه پین شده است.
+
+۵) مدل‌های زبانی (فایل‌های GGUF) — پس از دانلود کاربر
+   مسیر پس از دانلود: data/localmodel/models/
+   مجوزها (به‌ازای هر مدل، در زمان انتخاب به کاربر هم نشان داده می‌شود):
+     • Qwen3.5-0.8B (ggml-org)            — Apache License 2.0
+     • Qwen2.5-Coder-1.5B (bartowski)     — Apache License 2.0
+     • Qwen3-4B-Instruct-2507 (lmstudio)  — Apache License 2.0
+   منبع: Hugging Face — مجوز هر مدل توسط ناشر آن تعیین شده و شرایط
+   استفادهٔ تجاری مدل‌ها متفاوت است؛ پیش از ارائهٔ خدمت تجاری مبتنی بر
+   خروجی مدل‌ها، مجوز Apache-2.0 (بند NOTICE) را بازبینی کنید.
+
+۶) Playwright — مرورگر زندهٔ داخلی (اگر کاربر نصب کند)
+   مجوز: Apache License 2.0 — Microsoft Corporation
+   منبع: https://github.com/microsoft/playwright
+   نکته: خود Playwright در بسته نیست؛ فقط از نصب کاربر استفاده می‌شود.
+
+۷) Chromium — «مرورگر داخلی» (مؤلفهٔ اختیاری نصاب، ۴.۱۴.۰)
+   مسیر پس از نصب: browser/ (بستهٔ رسمی chromium-browser-snapshots Win_x64)
+   مجوز: BSD 3-Clause License — Copyright 2015 The Chromium Authors
+   متن کامل: licenses/LICENSE-Chromium-BSD.txt (ضمن بسته)
+   منبع: https://commondatastorage.googleapis.com/chromium-browser-snapshots/
+          Win_x64/1745146/chrome-win.zip
+   نکته: بسته بهینه شده است (حذف باینری تست ۳۶۹MB و localeهای غیر
+   فارسی/انگلیسی)؛ اعلان حق نشر در همین فایل و licenses/ محفوظ است.
+   اجزای ثالث درون Chromium (Blink، V8، Skia و…) تحت مجوزهای خودشان‌اند؛
+   فهرست کامل در منبع رسمی:
+   https://chromium.googlesource.com/chromium/src/+/main/third_party/
+
+──────────────────────────────────────────────────────────────────────────────
+اعلان عمومی مجوز MIT (برای موارد ۲ و ۴):
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, subject to the following conditions:
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+اعلان عمومی Apache License 2.0 (برای موارد ۵ و ۶):
+  Licensed under the Apache License, Version 2.0. You may obtain a copy at
+  http://www.apache.org/licenses/LICENSE-2.0 — Unless required by applicable
+  law or agreed to in writing, software distributed under the License is
+  distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+  KIND.
+
+سلب مسئولیت: MS Code و اجزای ثالث «هرگونه که هستند» ارائه می‌شوند.
+تماس: MoradiSobhan@gmail.com
