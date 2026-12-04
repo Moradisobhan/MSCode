@@ -1,0 +1,39 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# ===== ران‌تایم جاسازی‌شده (در بیلد پرتابل ساخته می‌شود؛ جزو سورس نیست) =====
+python/
+
+# ===== دادهٔ کاربر و وضعیت اجرا =====
+data/
+logs/
+.hamyar/
+
+# ===== خروجی بیلد =====
+build-portable/
+build-installer/output/
+dist/
+*.zip
+*.exe
+
+# ===== پیکربندی محلی و رمزها (هرگز کامیت نشود) =====
+config.json
+config.json.bak
+*.secret
+
+# ===== سیستم‌عامل و ادیتور =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+.vscode/
+.idea/

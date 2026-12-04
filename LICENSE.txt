@@ -1,0 +1,37 @@
+MS Code — AI Coding Assistant
+دستیار هوشمند برنامه‌نویسی
+
+Copyright (C) 2026 Sobhan Moradi. All rights reserved.
+حق نشر © ۲۰۲۶ سبحان مرادی. تمامی حقوق محفوظ است.
+
+Developer / Publisher : Sobhan Moradi
+Email                 : MoradiSobhan@gmail.com
+Website               : https://Sobhan-Moradi.ir
+
+--------------------------------------------------------------------
+1. Permission is granted to install and use MS Code free of charge,
+   on any number of your own devices, for personal or commercial use.
+2. You may not sell, rent, lease or redistribute MS Code (or any
+   modified version of it) as your own product without written
+   permission from the copyright holder.
+3. You may not remove or alter the copyright notice, the LICENSE file
+   or the "About" information inside the application.
+4. The software is provided "AS IS", without warranty of any kind.
+   In no event shall the author be liable for any damages arising
+   from the use of this software.
+5. Third-party components remain under their own licenses:
+   - Python (embedded runtime): Python Software Foundation License
+     (see python/LICENSE.txt inside the package)
+   - Vazirmatn font: SIL Open Font License 1.1
+
+--------------------------------------------------------------------
+۱. اجازهٔ نصب و استفادهٔ رایگان از MS Code روی هر تعداد دستگاه خودتان،
+   برای مصارف شخصی یا تجاری، داده می‌شود.
+۲. فروش، اجاره یا بازنشر MS Code (یا نسخهٔ تغییریافتهٔ آن) تحت نام یا
+   برند دیگری، بدون اجازهٔ کتبی صاحب اثر ممنوع است.
+۳. حذف یا تغییر اعلان کپی‌رایت، فایل LICENSE و اطلاعات «دربارهٔ» داخل
+   برنامه مجاز نیست.
+۴. این نرم‌افزار «همان‌گونه که هست» عرضه می‌شود و هیچ‌گونه ضمانتی ندارد.
+   نویسنده مسئول هیچ خسارتی ناشی از استفاده از این نرم‌افزار نیست.
+۵. اجزای شخص ثالث تحت مجوز خودشان هستند: پایتون (PSF) و فونت وزیرمتن
+   (SIL OFL 1.1).
